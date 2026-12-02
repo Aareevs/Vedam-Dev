@@ -1,16 +1,30 @@
-# React + Vite
+# React Sem 3
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A single Vite + React app. Each lecture's components live in their own `Lec-0N` folder and are wired up in `src/App.jsx` (earlier lectures are left commented out, so uncomment the one you want to view).
 
-Currently, two official plugins are available:
+## Lecture guide
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Folder | Topic | Files |
+|---|---|---|
+| Lec-01 | Intro / setup | (empty placeholder) |
+| Lec-02 | `useState` + `useEffect` | `useEffectDemo.jsx` |
+| Lec-03 | React Router, `useParams`, `useNavigate` | `Navbar`, `Home`, `About`, `ProductList`, `ProductData` (product detail by id) |
+| Lec-04 | Context API (`createContext`, `useContext`) | `Context.jsx`, `A.jsx` |
+| Lec-05 | `useReducer` | `useReducerDemo.jsx`, `ToDoList.jsx` |
+| Lec-06 | Performance: `useMemo`, `useCallback`, child re-renders | `MemoFuncDemo.jsx`, `Child.jsx` |
+| Lec-07 | Search with `useEffect` + `useMemo` | `ProductSearch.jsx` |
 
-## React Compiler
+## Project layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `src/` — app entry (`main.jsx`, `App.jsx`, styles, assets)
+- `public/` — static assets
+- `dist/` — production build output
+- `vite.config.js`, `eslint.config.js` — tooling
 
-## Expanding the ESLint configuration
+## Run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev      # dev server
+npm run build    # production build into dist/
+```
